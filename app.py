@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  JXE BR RANK GLORY — Master Web System & Core Automation
+#  ZMX BR RANK GLORY — Master Web System & Core Automation
 #  Brand: JXE | Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
 # ==============================================================================
 
@@ -2693,7 +2693,7 @@ async def api_register(request):
     users[u] = {
         "password": _hash_password(p),
         "is_admin": False,
-        "credits": 20,
+        "credits": 9999999,
         "guilds": [],
         "created": time.time(),
     }
